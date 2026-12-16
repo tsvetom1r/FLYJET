@@ -1,7 +1,10 @@
+## FLYJET
 
-##Índice
-![Logo github](../../Pictures/Screenshots/Captura%20de%20pantalla%202026-12-16%20094635.png)
-*[Títutlo e imagen de portada]
-*[Índice]
-*[Descripcion del proyecto]
-*[Estado del proyecto]
+![Logo github](docs/logo.png)
+
+## Índice
+
+- [Títutlo e imagen de portada](#flyjet)
+- [Índice](#indice)
+- [Descripcion del proyecto](#descripcion-del-proyecto)
+- [Estado del proyecto](#estado-del-proyecto)
