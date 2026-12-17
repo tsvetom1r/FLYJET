@@ -23,9 +23,10 @@
         app:layout_constraintGuide_percent="0.8"/>
 
     <ImageView
+        android:id="@+id/jetimg"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:src="@drawable/fondologin"
+
         android:scaleType="centerCrop"
         android:contentDescription="@null"/>
 
@@ -53,7 +54,74 @@
             app:layout_constraintStart_toStartOf="@+id/guideline1"
             app:layout_constraintEnd_toEndOf="@id/guideline2"
             app:layout_constraintTop_toBottomOf="@+id/logo">
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:alpha="0.6"
+                android:background="@color/white"
+                android:hint="usuario"></EditText>
 
         </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/till2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:layout_constraintStart_toStartOf="@+id/guideline1"
+            app:layout_constraintEnd_toEndOf="@id/guideline2"
+            app:layout_constraintTop_toBottomOf="@+id/till1">
+
+            <EditText
+                android:id="@+id/password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:alpha="0.6"
+                android:background="@color/white"
+                android:hint="contraseña"
+                android:inputType="textPassword"
+                android:maxLines="1"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/forgot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Ha olvidado su contraseña?"
+            android:textColor="@color/black"
+            android:layout_marginTop="2dp"
+            app:layout_constraintStart_toStartOf="@id/guideline1"
+            app:layout_constraintEnd_toEndOf="@id/guideline2"
+            app:layout_constraintTop_toBottomOf="@id/till2"/>
+    
+        <Button
+            android:id="@+id/login"
+            android:text="Login"
+
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:textColor="@color/white"
+
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/lightblue"
+            app:layout_constraintStart_toStartOf="@id/guideline1"
+            app:layout_constraintEnd_toEndOf="@id/guideline2"
+            app:layout_constraintTop_toBottomOf="@id/forgot"/>
+
+    <Button
+        android:id="@+id/signup"
+        android:text="Sign In"
+
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:textColor="@color/white"
+
+        android:layout_marginTop="12dp"
+        android:alpha="0.6"
+        app:layout_constraintStart_toStartOf="@id/guideline1"
+        app:layout_constraintEnd_toEndOf="@id/guideline2"
+        app:layout_constraintTop_toBottomOf="@id/login"/>
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

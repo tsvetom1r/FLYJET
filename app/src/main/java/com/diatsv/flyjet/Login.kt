@@ -1,10 +1,13 @@
 package com.diatsv.flyjet
 
 import android.os.Bundle
+import android.widget.ImageView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import coil3.load
+import coil3.request.crossfade
 
 class Login : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -16,5 +19,10 @@ class Login : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        val jetLogo = findViewById<ImageView>(R.id.jetimg)
+        jetLogo?.load(R.drawable.imagenfondo){
+            crossfade(true)
+        }
+
     }
 }
