@@ -11,4 +11,8 @@
 
 ### Descripción del proyecto 
 
-FlyJet es una aplicación de vuelos privados 
+FlyJet es una aplicación de vuelos privados
+
+### Pantallas
+Previsualización Login todavia con ciertos aspectos que mejorar, debatir, contrastar y pulir. 17/12/26
+![Login screen](docs/loginpic.png)
